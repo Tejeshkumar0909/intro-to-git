@@ -14,4 +14,5 @@ Here are some of the most commonly used Git commands:
 * **`git branch`**: List all branches in your repository.
 * **`git checkout <branch>`**: Switch to a different branch (use `-b` to create a new one).
 * **`git merge <branch>`**: Merge the specified branch into your current branch.
-* **`git log`**: Show the commit history.
+
+# HI this is tejesh
